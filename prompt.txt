@@ -1,0 +1,12 @@
+BOUNTY: slug u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a, "Kitchen Candle: An Inspired-by Mahogany Teakwood Recipe", GitHub-backed (repo_url+commit_sha wajib), gratis, deadline 17 Des 2026 19:00 WIB. Entry 1 kita rank 3790/5770 generik — entry 2 harus beda total. (Percobaan build sebelumnya kena flag sistem di direktori lokalnya dan dikarantina; kamu mulai dari nol di direktori+repo baru.)
+
+BRIEF JURI (pairwise): resep lilin DIY sederhana inspired-by Mahogany Teakwood dari public notes: rich mahogany, black teakwood, dark oak, frosted lavender. Wajib: wax amount, fragrance load, wick size in grams, langkah melt/mix/pour singkat first-timer, curing time, satu burn-safety note, total ≤1000 karakter, original inspired-by. Kriteria: (1) fit, (2) notes setia blend original believable, (3) amounts weighable & add up pourable (gram jelas, proporsi isi vessel & set), (4) langkah followable berurutan tanpa gap + curing, (5) tutup satu safety note sound. "Tested maker notes beats brand talk/vague adjectives."
+
+ARAH TEKS (keputusan quality gate koordinator: maker-notes + troubleshooting + rincian per-note; tulis dengan kata/angka pilihanmu sendiri):
+- Judul gaya "Maker Notes: ..." beda dari klaster generik.
+- Vessel diameter konkret (mis. 70mm jar), wick type+size+gram (mis. CD-12, 3g tabbed).
+- Wax gram + fragrance total gram + % load + rincian per note (mahogany/black teakwood/dark oak/frosted lavender) JUMLAH PAS = total fragrance. Total pour masuk akal mengisi vessel (sebut sisa ruang di bawah rim bila muat).
+- Suhu °C konkret: melt, add fragrance (alasan singkat), pour; stir durasi; centering wick; top-up sinkhole singkat.
+- Cure hari konkret + first burn guidance.
+- Tutup SATU safety note spesifik satu kalimat.
+- Panjang total teks entry target 850–980 karakter, JANGAN >1000. Hitung persis python sebelum commit.
